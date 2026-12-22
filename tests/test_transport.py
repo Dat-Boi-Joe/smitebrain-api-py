@@ -41,6 +41,7 @@ class Server:
         self.answers: list[bytes] = []
         self.received: list[str] = []
         self.release = threading.Event()
+        self._closing = False
         self._socket = socket.create_server(("127.0.0.1", 0))
         self.url = f"http://127.0.0.1:{self._socket.getsockname()[1]}"
         self._thread = threading.Thread(target=self._serve, daemon=True)
@@ -48,11 +49,10 @@ class Server:
 
     def _serve(self) -> None:
         while True:
-            try:
-                connection, _ = self._socket.accept()
-            except OSError:
-                return
+            connection, _ = self._socket.accept()
             with connection:
+                if self._closing:
+                    return
                 request = b""
                 while b"\r\n\r\n" not in request:
                     request += connection.recv(65536)
@@ -65,9 +65,11 @@ class Server:
 
     def close(self) -> None:
         self.release.set()
-        self._socket.shutdown(socket.SHUT_RDWR)
-        self._socket.close()
+        # Only a connection ends a waiting accept() on every operating system.
+        self._closing = True
+        socket.create_connection(self._socket.getsockname()).close()
         self._thread.join(10)
+        self._socket.close()
 
 
 @pytest.fixture
