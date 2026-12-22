@@ -1,0 +1,107 @@
+{
+ "data": [
+  {
+   "god": "god_1000",
+   "bands": [
+    {
+     "band": "deity-only",
+     "minSr": 5600,
+     "maxSr": null,
+     "games": 0,
+     "wins": 0,
+     "winRate": null,
+     "winRateLowerBound": null,
+     "winRateUpperBound": null,
+     "aBandFieldFromTheFuture": 1
+    }
+   ],
+   "bandDelta": null,
+   "floors": [
+    {
+     "rank": {
+      "id": "deity",
+      "minSr": 5600,
+      "label": "Deity"
+     },
+     "games": 0,
+     "wins": 0,
+     "winRate": null,
+     "winRateLowerBound": null,
+     "winRateUpperBound": null,
+     "pickRate": null,
+     "aFloorFieldFromTheFuture": true
+    }
+   ],
+   "tier": "S"
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "computedAt": "2026-12-18T01:14:44Z",
+  "scope": {
+   "role": "roamer",
+   "roleRequested": "main",
+   "window": {
+    "id": "ob51",
+    "patch": "ob51",
+    "startsAt": "2026-12-29T11:30:00Z",
+    "endsAt": "2026-12-30T01:14:44Z",
+    "patches": [
+     "ob51"
+    ],
+    "aWindowFieldFromTheFuture": 1
+   },
+   "minGames": 0,
+   "aScopeFieldFromTheFuture": 1
+  },
+  "sample": {
+   "obsidian": {
+    "matches": 0,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "playersPerMatch": 0
+   },
+   "master": {
+    "matches": 0,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "playersPerMatch": 0
+   },
+   "demigod": {
+    "matches": 0,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "playersPerMatch": 0
+   },
+   "deity": {
+    "matches": 0,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "playersPerMatch": 0
+   }
+  },
+  "count": {
+   "matched": 1,
+   "returned": 1
+  },
+  "names": {
+   "god_1000": "Future"
+  },
+  "notes": [
+   {
+    "code": "small_sample",
+    "message": "Few games."
+   }
+  ],
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ },
+ "aNewTopLevelField": "ignored"
+}

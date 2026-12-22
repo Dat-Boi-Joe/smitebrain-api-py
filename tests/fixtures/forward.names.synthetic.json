@@ -1,0 +1,26 @@
+{
+ "data": [
+  {
+   "id": "aspect_900",
+   "slug": "orphan",
+   "name": "Orphan",
+   "type": "aspect",
+   "god": null
+  },
+  {
+   "id": "skin_7",
+   "slug": "future",
+   "name": "Future",
+   "type": "skin",
+   "aFieldFromTheFuture": {
+    "nested": true
+   }
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "cataloguePatch": "ob50",
+  "anotherNewField": true
+ },
+ "aNewTopLevelField": 1
+}

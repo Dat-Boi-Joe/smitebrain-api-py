@@ -1,0 +1,122 @@
+{
+ "data": {
+  "god": "god_1000",
+  "builds": [
+   {
+    "playedOn": "2027-01-02",
+    "patch": null,
+    "role": "roamer",
+    "result": "draw",
+    "aspect": null,
+    "aspectKnown": false,
+    "equipment": [
+     {
+      "slot": "aspect",
+      "position": null,
+      "item": null,
+      "type": null,
+      "tier": null
+     },
+     {
+      "slot": "core",
+      "position": 1,
+      "item": "item_900",
+      "type": "trinket",
+      "tier": 0,
+      "aFieldFromTheFuture": true
+     },
+     {
+      "slot": "core",
+      "position": null,
+      "item": "item_1",
+      "type": "item",
+      "tier": null,
+      "derived": true
+     },
+     {
+      "slot": "mount",
+      "position": 9,
+      "item": "item_901",
+      "type": "god-item",
+      "tier": null
+     },
+     {
+      "slot": "unknown",
+      "position": null,
+      "item": null,
+      "type": null,
+      "tier": null
+     }
+    ],
+    "opponents": [],
+    "aBuildFieldFromTheFuture": {
+     "x": 1
+    }
+   },
+   {
+    "playedOn": "2027-01-01",
+    "patch": "ob51",
+    "role": "mid",
+    "result": "win",
+    "aspect": null,
+    "aspectKnown": true,
+    "equipment": [],
+    "opponents": [
+     "god_5"
+    ]
+   }
+  ],
+  "aDataFieldFromTheFuture": 1
+ },
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "computedAt": "2027-01-02T01:00:00Z",
+  "scope": {
+   "rank": {
+    "id": "grandmaster",
+    "minSr": 5600,
+    "label": "ignored"
+   },
+   "role": "mid",
+   "roleRequested": "main",
+   "window": {
+    "id": "current-patch",
+    "patch": "ob51",
+    "startsAt": "2026-12-29T11:30:00Z",
+    "endsAt": "2027-01-02T01:00:00Z",
+    "patches": [
+     "ob51"
+    ],
+    "name": "ignored"
+   },
+   "result": "draw",
+   "aScopeFieldFromTheFuture": null
+  },
+  "count": {
+   "matched": 2,
+   "returned": 2,
+   "kept": 50,
+   "dropped": 1
+  },
+  "names": {
+   "god_1000": "Future"
+  },
+  "requested": {
+   "input": "fut",
+   "id": "god_1000",
+   "name": "Future"
+  },
+  "notes": [
+   {
+    "code": "no_main_role",
+    "message": "ignored"
+   }
+  ],
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ },
+ "aNewTopLevelField": "ignored"
+}

@@ -1,0 +1,70 @@
+{
+ "data": [
+  {
+   "id": "item_300",
+   "slug": "divine-ruin",
+   "name": "Divine Ruin",
+   "type": "item",
+   "matchedOn": "effect",
+   "tier": 3,
+   "excerpt": "Applies 40% anti heal for 5s"
+  },
+  {
+   "id": "item_301",
+   "slug": "greater-beads",
+   "name": "Greater Beads",
+   "type": "relic",
+   "matchedOn": "spelling",
+   "tier": null,
+   "upgradeOf": "item_46",
+   "aFieldFromTheFuture": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "aspect_1",
+   "slug": "aspect-of-pride",
+   "name": "Aspect of Pride",
+   "type": "aspect",
+   "god": "god_3",
+   "matchedOn": "initials"
+  },
+  {
+   "id": "aspect_900",
+   "slug": "orphan",
+   "name": "Orphan",
+   "type": "aspect",
+   "god": null,
+   "matchedOn": "name",
+   "upgradeOf": null,
+   "excerpt": null
+  },
+  {
+   "id": "skin_7",
+   "slug": "future",
+   "name": "Future",
+   "type": "skin",
+   "matchedOn": "lore"
+  }
+ ],
+ "meta": {
+  "notes": [
+   {
+    "code": "did_you_mean",
+    "message": "Try again.",
+    "suggest": {
+     "minGames": 0
+    }
+   }
+  ],
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "cataloguePatch": "ob50",
+  "names": {
+   "god_3": "Anhur"
+  },
+  "count": null,
+  "anotherNewField": true
+ },
+ "aNewTopLevelField": 1
+}

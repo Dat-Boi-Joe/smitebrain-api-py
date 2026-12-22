@@ -1,0 +1,81 @@
+{
+ "data": [
+  {
+   "god": "god_1000",
+   "builds": [
+    {
+     "playedOn": "2027-01-02",
+     "patch": null,
+     "role": "roamer",
+     "result": "draw",
+     "aspect": "aspect_900",
+     "aspectKnown": true,
+     "equipment": [
+      {
+       "slot": "aspect",
+       "position": null,
+       "item": "aspect_900",
+       "type": "aspect",
+       "tier": null
+      },
+      {
+       "slot": "mount",
+       "position": 12,
+       "item": null,
+       "type": "saddle",
+       "tier": null,
+       "derived": true,
+       "new": 1
+      }
+     ],
+     "opponents": [
+      "god_1",
+      "god_1001"
+     ],
+     "aBuildFieldFromTheFuture": 1
+    }
+   ],
+   "aGodFieldFromTheFuture": "ignored"
+  },
+  {
+   "god": "god_1001",
+   "builds": []
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "computedAt": "2027-01-02T01:00:00Z",
+  "scope": {
+   "rank": {
+    "id": "master",
+    "minSr": 4400
+   },
+   "role": "roamer",
+   "window": {
+    "id": "ob51",
+    "patch": "ob51",
+    "startsAt": "2026-12-29T11:30:00Z",
+    "endsAt": "2027-01-02T01:00:00Z",
+    "patches": [
+     "ob51"
+    ]
+   }
+  },
+  "count": {
+   "matched": 1,
+   "returned": 1,
+   "kept": 50
+  },
+  "names": {
+   "god_1000": "Future"
+  },
+  "notes": [
+   {
+    "code": "small_sample",
+    "message": "ignored"
+   }
+  ],
+  "aMetaFieldFromTheFuture": true
+ },
+ "aNewTopLevelField": "ignored"
+}

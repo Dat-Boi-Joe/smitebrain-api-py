@@ -1,0 +1,96 @@
+{
+ "data": {
+  "god": "god_5",
+  "bands": [
+   {
+    "band": "obsidian-only",
+    "minSr": 3800,
+    "maxSr": 4399,
+    "games": 2728,
+    "wins": 1488,
+    "winRate": 0.5455,
+    "winRateLowerBound": 0.5267,
+    "winRateUpperBound": 0.5641,
+    "aBandFieldFromTheFuture": 1
+   },
+   {
+    "band": "deity-only",
+    "minSr": 6000,
+    "maxSr": null,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null
+   }
+  ],
+  "bandDelta": -0.0476,
+  "floors": [
+   {
+    "rank": {
+     "id": "deity",
+     "minSr": 6000,
+     "label": "Deity and above"
+    },
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "pickRate": null,
+    "aFloorFieldFromTheFuture": []
+   }
+  ],
+  "aDataFieldFromTheFuture": {}
+ },
+ "meta": {
+  "release": "r1-test",
+  "computedAt": "2027-01-01T00:00:00Z",
+  "sample": {
+   "obsidian": {
+    "matches": 1,
+    "games": 2,
+    "wins": 1,
+    "winRate": null,
+    "playersPerMatch": 2
+   },
+   "master": {
+    "matches": 0,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "playersPerMatch": 0
+   },
+   "demigod": {
+    "matches": 0,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "playersPerMatch": 0
+   },
+   "deity": {
+    "matches": 0,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "playersPerMatch": 0
+   }
+  },
+  "scope": {
+   "role": "jungle",
+   "roleRequested": "main",
+   "window": {
+    "id": "30d"
+   }
+  },
+  "requested": {
+   "input": "loki",
+   "id": "god_5",
+   "name": "Loki"
+  },
+  "names": {
+   "god_5": "Loki"
+  },
+  "aMetaFieldFromTheFuture": true
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "data": [
+  {
+   "god": "god_1000",
+   "games": 0,
+   "wins": 0,
+   "winRate": null,
+   "winRateLowerBound": null,
+   "winRateUpperBound": null,
+   "pickRate": null,
+   "roles": [
+    {
+     "role": "roamer",
+     "games": 0,
+     "wins": 0,
+     "winRate": null,
+     "winRateLowerBound": null,
+     "winRateUpperBound": null,
+     "share": null,
+     "aRoleFieldFromTheFuture": 1
+    }
+   ],
+   "averages": {
+    "kills": null,
+    "deaths": null,
+    "assists": null,
+    "damage": null,
+    "damageMitigated": null,
+    "damageTaken": null,
+    "healing": 12.5
+   },
+   "tier": "S"
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "computedAt": "2026-12-18T01:14:44Z",
+  "sample": {
+   "matches": 0,
+   "games": 0,
+   "wins": 0,
+   "winRate": null,
+   "playersPerMatch": 0,
+   "aSampleFieldFromTheFuture": true
+  },
+  "count": {
+   "matched": 1,
+   "returned": 1
+  },
+  "names": {
+   "god_1000": "Future"
+  },
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ },
+ "aNewTopLevelField": "ignored"
+}

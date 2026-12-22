@@ -1,0 +1,74 @@
+{
+ "data": {
+  "item": "item_148",
+  "kind": "item",
+  "summary": null,
+  "requested": "item_157",
+  "slots": [
+   {
+    "item": "item_148",
+    "games": 2288,
+    "wins": 1224,
+    "winRate": 0.535,
+    "winRateLowerBound": 0.5145,
+    "winRateUpperBound": 0.5553,
+    "useRate": 0.1665,
+    "type": "starter",
+    "tier": null,
+    "slot": "starter",
+    "upgradesTo": "item_157",
+    "upgradedGames": 1540,
+    "slotRank": 1,
+    "slotItems": 11
+   },
+   {
+    "item": "item_148",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "useRate": null,
+    "type": "trinket",
+    "tier": null,
+    "slot": "trinket-slot",
+    "slotRank": 4,
+    "slotItems": 0,
+    "aSlotFieldFromTheFuture": [
+     1,
+     2
+    ]
+   },
+   {
+    "item": "item_148",
+    "games": 3,
+    "wins": 1,
+    "winRate": 0.3333,
+    "winRateLowerBound": 0.0615,
+    "winRateUpperBound": 0.7923,
+    "useRate": 0.0002,
+    "type": "starter",
+    "tier": null,
+    "slot": "unknown",
+    "slotRank": 2,
+    "slotItems": 5
+   }
+  ],
+  "aDataFieldFromTheFuture": "x"
+ },
+ "meta": {
+  "notes": [
+   {
+    "code": "starter_family",
+    "message": "Starter stats cover both."
+   }
+  ],
+  "release": "r1-test",
+  "requested": {
+   "input": "bumba ham",
+   "id": "item_157",
+   "name": "Bumba's Hammer"
+  },
+  "aMetaFieldFromTheFuture": 1
+ }
+}

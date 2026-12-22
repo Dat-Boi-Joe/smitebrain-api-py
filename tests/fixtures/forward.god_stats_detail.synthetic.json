@@ -1,0 +1,181 @@
+{
+ "data": {
+  "god": "god_1000",
+  "games": 0,
+  "wins": 0,
+  "winRate": null,
+  "winRateLowerBound": null,
+  "winRateUpperBound": null,
+  "pickRate": null,
+  "roles": [],
+  "averages": {
+   "kills": null,
+   "deaths": null,
+   "assists": null,
+   "damage": null,
+   "damageMitigated": null,
+   "damageTaken": null
+  },
+  "aspects": [
+   {
+    "aspect": null,
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "useRate": null,
+    "anAspectFieldFromTheFuture": 1
+   }
+  ],
+  "unknownAspectGames": 3,
+  "starters": [
+   {
+    "item": "item_1000",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "useRate": null,
+    "upgradesTo": null,
+    "upgradedGames": 0,
+    "aStarterFieldFromTheFuture": []
+   }
+  ],
+  "relics": [],
+  "curios": [
+   {
+    "item": "item_1001",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "useRate": null,
+    "anItemFieldFromTheFuture": "x"
+   }
+  ],
+  "core": [
+   {
+    "item": "item_1002",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "useRate": null,
+    "type": "trinket",
+    "tier": null,
+    "aCoreFieldFromTheFuture": {}
+   },
+   {
+    "item": "item_1003",
+    "games": 1,
+    "wins": 1,
+    "winRate": 1,
+    "winRateLowerBound": 0.2065,
+    "winRateUpperBound": 1,
+    "useRate": 1,
+    "type": "god-item",
+    "tier": 0
+   }
+  ],
+  "matchups": [
+   {
+    "opponent": "god_1001",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "delta": null,
+    "opponentRole": null,
+    "aMatchupFieldFromTheFuture": 2
+   },
+   {
+    "opponent": "god_1002",
+    "games": 1,
+    "wins": 0,
+    "winRate": 0,
+    "winRateLowerBound": 0,
+    "winRateUpperBound": 0.7935,
+    "delta": -0.5,
+    "opponentRole": "roamer"
+   }
+  ],
+  "consumables": [
+   {
+    "item": "item_9"
+   }
+  ]
+ },
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "computedAt": "2026-12-18T01:14:44Z",
+  "requested": {
+   "input": "futu",
+   "id": "god_1000",
+   "name": "Future"
+  },
+  "notes": [
+   {
+    "code": "a_code_from_the_future",
+    "message": "Hello."
+   }
+  ],
+  "scope": {
+   "rank": {
+    "id": "master",
+    "minSr": 4400
+   },
+   "role": null
+  },
+  "sample": {
+   "matches": 0,
+   "games": 0,
+   "wins": 0,
+   "winRate": null,
+   "playersPerMatch": 0
+  },
+  "count": {
+   "aspects": {
+    "matched": 1,
+    "returned": 1
+   },
+   "starters": {
+    "matched": 1,
+    "returned": 1
+   },
+   "relics": {
+    "matched": 0,
+    "returned": 0
+   },
+   "curios": {
+    "matched": 1,
+    "returned": 1
+   },
+   "core": {
+    "matched": 2,
+    "returned": 2
+   },
+   "matchups": {
+    "matched": 2,
+    "returned": 2
+   },
+   "consumables": {
+    "matched": 1,
+    "returned": 1
+   }
+  },
+  "names": {
+   "god_1000": "Future"
+  },
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ },
+ "aNewTopLevelField": "ignored"
+}

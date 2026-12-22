@@ -1,0 +1,40 @@
+{
+ "data": [
+  {
+   "id": "demigod",
+   "name": "Demigod",
+   "tier": "demigod",
+   "division": null,
+   "order": 26,
+   "minSr": 5000,
+   "maxSr": null,
+   "topPlayers": null,
+   "statsRank": "demigod"
+  },
+  {
+   "id": "ascendant",
+   "name": "Ascendant",
+   "tier": "ascendant",
+   "division": null,
+   "order": 28,
+   "minSr": 6000,
+   "maxSr": null,
+   "topPlayers": 10,
+   "statsRank": "ascendant",
+   "description": "The top 10 players.",
+   "aFieldFromTheFuture": {
+    "nested": [
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "cataloguePatch": "ob50",
+  "anotherNewField": true
+ },
+ "aNewTopLevelField": 1
+}

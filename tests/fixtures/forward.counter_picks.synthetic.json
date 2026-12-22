@@ -1,0 +1,85 @@
+{
+ "data": [
+  {
+   "god": "god_1000",
+   "games": 0,
+   "wins": 0,
+   "winRate": null,
+   "winRateLowerBound": null,
+   "winRateUpperBound": null,
+   "against": {
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "delta": null,
+    "anAgainstFieldFromTheFuture": 1
+   },
+   "matchups": [
+    {
+     "opponent": "god_1001",
+     "games": 0,
+     "wins": 0,
+     "winRate": null,
+     "winRateLowerBound": null,
+     "winRateUpperBound": null,
+     "delta": null,
+     "aMatchupFieldFromTheFuture": []
+    }
+   ],
+   "aPickFieldFromTheFuture": "x"
+  },
+  {
+   "god": "god_1002",
+   "games": 3,
+   "wins": 2,
+   "winRate": 0.6667,
+   "winRateLowerBound": 0.2077,
+   "winRateUpperBound": 0.9385,
+   "against": {
+    "games": 1,
+    "wins": 1,
+    "winRate": 1,
+    "winRateLowerBound": 0.2065,
+    "winRateUpperBound": 1
+   }
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "opponents": [
+   {
+    "god": "god_1001",
+    "roles": [
+     {
+      "role": "roamer",
+      "games": 0,
+      "wins": 0,
+      "winRate": null,
+      "winRateLowerBound": null,
+      "winRateUpperBound": null,
+      "share": null,
+      "aRoleFieldFromTheFuture": 1
+     }
+    ],
+    "anOpponentFieldFromTheFuture": 2
+   },
+   {
+    "god": "god_1003"
+   }
+  ],
+  "notes": [
+   {
+    "code": "a_code_from_the_future",
+    "message": "Hello."
+   }
+  ],
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ },
+ "aNewTopLevelField": "ignored"
+}

@@ -1,0 +1,38 @@
+{
+ "data": [
+  {
+   "gameId": 1,
+   "slug": "future",
+   "name": "Future",
+   "status": "reworking",
+   "id": "god_1000",
+   "title": "Yet to Come",
+   "pantheon": "Atlantean",
+   "recommendedRoles": [
+    "mid",
+    "roamer"
+   ],
+   "range": "global",
+   "basicAttack": "true",
+   "resource": "focus",
+   "classes": [],
+   "descriptors": [],
+   "defaultSkin": null,
+   "icon": "https://api.smitebrain.com/v1/media/gods/icons/future.png",
+   "url": "https://smitebrain.com/gods/future",
+   "aFieldFromTheFuture": {
+    "nested": [
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "cataloguePatch": "ob50",
+  "anotherNewField": true
+ },
+ "aNewTopLevelField": "ignored"
+}

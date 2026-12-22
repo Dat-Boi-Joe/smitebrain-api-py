@@ -1,0 +1,96 @@
+{
+ "data": [
+  {
+   "god": "god_1000",
+   "previous": {
+    "patch": "ob50",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "pickRate": null,
+    "aRecordFieldFromTheFuture": 1
+   },
+   "current": {
+    "patch": "ob51",
+    "games": 12,
+    "wins": 6,
+    "winRate": 0.5,
+    "winRateLowerBound": 0.2538,
+    "winRateUpperBound": 0.7462,
+    "pickRate": 0.01
+   },
+   "winRateDelta": null,
+   "pickRateDelta": null,
+   "banRateDelta": 0.1
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "computedAt": "2026-12-30T01:14:44Z",
+  "scope": {
+   "rank": {
+    "id": "deity",
+    "minSr": 5600,
+    "label": "Deity"
+   },
+   "role": "roamer",
+   "roleRequested": "main",
+   "window": {
+    "id": "current-patch",
+    "patch": "ob51",
+    "startsAt": "2026-12-29T11:30:00Z",
+    "endsAt": "2026-12-30T01:14:44Z",
+    "patches": [
+     "ob51"
+    ],
+    "aWindowFieldFromTheFuture": 1
+   },
+   "previousWindow": {
+    "id": "previous-patch",
+    "patch": "ob50",
+    "startsAt": "2026-12-15T11:30:00Z",
+    "endsAt": "2026-12-29T11:30:00Z",
+    "patches": [
+     "ob50"
+    ]
+   },
+   "aScopeFieldFromTheFuture": 1
+  },
+  "sample": {
+   "matches": 20,
+   "games": 100,
+   "wins": 52,
+   "winRate": 0.52,
+   "playersPerMatch": 5,
+   "aSampleFieldFromTheFuture": true
+  },
+  "previousSample": {
+   "matches": 0,
+   "games": 0,
+   "wins": 0,
+   "winRate": null,
+   "playersPerMatch": 0
+  },
+  "count": {
+   "matched": 1,
+   "returned": 1
+  },
+  "names": {
+   "god_1000": "Future"
+  },
+  "notes": [
+   {
+    "code": "small_sample",
+    "message": "Few games."
+   }
+  ],
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ },
+ "aNewTopLevelField": "ignored"
+}

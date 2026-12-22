@@ -1,0 +1,84 @@
+{
+ "data": [
+  {
+   "god": "god_1000",
+   "games": 1,
+   "wins": 1,
+   "winRate": 1,
+   "winRateLowerBound": 0.2065,
+   "winRateUpperBound": 1,
+   "pickRate": 0.0004,
+   "roles": [
+    {
+     "role": "roamer",
+     "games": 1,
+     "wins": 1,
+     "winRate": 1,
+     "winRateLowerBound": 0.2065,
+     "winRateUpperBound": 1,
+     "share": 1
+    }
+   ],
+   "averages": {
+    "kills": 1,
+    "healing": 12.5
+   },
+   "aspects": [],
+   "unknownAspectGames": 1,
+   "starters": [],
+   "relics": [],
+   "curios": [],
+   "core": [
+    {
+     "item": "item_1002",
+     "games": 1,
+     "wins": 1,
+     "winRate": 1,
+     "winRateLowerBound": 0.2065,
+     "winRateUpperBound": 1,
+     "useRate": 1,
+     "type": "trinket",
+     "tier": 4
+    }
+   ],
+   "matchups": [
+    {
+     "opponent": "god_1001",
+     "games": 1,
+     "wins": 1,
+     "winRate": 1,
+     "winRateLowerBound": 0.2065,
+     "winRateUpperBound": 1,
+     "delta": 0,
+     "opponentRole": "roamer"
+    }
+   ],
+   "tier": "S"
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "computedAt": "2026-12-18T01:14:44Z",
+  "sample": {
+   "matches": 1,
+   "games": 1,
+   "wins": 1,
+   "winRate": 1,
+   "playersPerMatch": 1,
+   "aSampleFieldFromTheFuture": true
+  },
+  "count": {
+   "matched": 1,
+   "returned": 1,
+   "skipped": 0
+  },
+  "names": {
+   "god_1000": "Future"
+  },
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ }
+}

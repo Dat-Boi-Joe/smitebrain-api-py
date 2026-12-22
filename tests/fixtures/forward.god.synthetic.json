@@ -1,0 +1,176 @@
+{
+ "data": {
+  "gameId": 1,
+  "slug": "future",
+  "name": "Future",
+  "status": "active",
+  "id": "god_1000",
+  "title": "Yet to Come",
+  "pantheon": null,
+  "summary": null,
+  "bio": null,
+  "lore": null,
+  "recommendedRoles": [],
+  "range": null,
+  "basicAttack": null,
+  "resource": null,
+  "classes": null,
+  "descriptors": [],
+  "ratings": {
+   "offense": {
+    "start": 2.5,
+    "potential": null,
+    "peak": 9
+   },
+   "defense": {
+    "start": null,
+    "potential": null
+   },
+   "ability": {
+    "start": 1,
+    "potential": 5
+   },
+   "utility": {
+    "start": 1,
+    "potential": 1
+   }
+  },
+  "scaling": {
+   "strength": null,
+   "intelligence": 3,
+   "luck": 2
+  },
+  "baseStats": [
+   {
+    "stat": "luck",
+    "points": [
+     [
+      1,
+      1.5
+     ],
+     [
+      20,
+      30
+     ]
+    ],
+    "curve": "linear"
+   }
+  ],
+  "xpToReach": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    308
+   ]
+  ],
+  "abilities": [
+   {
+    "slot": 6,
+    "kind": "transformation",
+    "effect": null,
+    "name": "Nameless",
+    "description": null,
+    "cooldown": null,
+    "costs": [
+     {
+      "label": "Cost",
+      "byRank": [
+       10
+      ],
+      "resource": "luck"
+     }
+    ],
+    "values": [
+     {
+      "name": "Damage",
+      "byRank": [
+       1,
+       2
+      ],
+      "unit": "flat"
+     }
+    ],
+    "scalings": [
+     {
+      "name": "Damage_Scaling",
+      "terms": [
+       {
+        "stat": null,
+        "byRank": [
+         0.5
+        ]
+       },
+       {
+        "stat": "luck",
+        "byRank": [
+         0.1
+        ],
+        "cap": 3
+       }
+      ],
+      "aNewScalingField": 1
+     }
+    ],
+    "icon": null,
+    "aNewAbilityField": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "alternateAbilities": [],
+  "aspects": [
+   {
+    "gameId": null,
+    "slug": "aspect-of-nothing",
+    "name": "Aspect of Nothing",
+    "id": "aspect_999",
+    "description": null,
+    "icon": null,
+    "tier": 2
+   }
+  ],
+  "defaultSkin": null,
+  "skins": [
+   {
+    "id": "skin_9999",
+    "gameId": null,
+    "name": "Unseen",
+    "rarity": null,
+    "source": null,
+    "recolors": [
+     {
+      "id": "skin_10000",
+      "gameId": null,
+      "name": "Unseen - Red",
+      "hue": 0
+     }
+    ],
+    "image": null,
+    "voicePack": true
+   }
+  ],
+  "icon": null,
+  "url": "https://smitebrain.com/gods/future",
+  "aFieldFromTheFuture": {
+   "nested": true
+  }
+ },
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "cataloguePatch": "ob50",
+  "names": {
+   "god_1000": "Future"
+  },
+  "requested": {
+   "input": "futur",
+   "id": "god_1000",
+   "name": "Future"
+  },
+  "anotherNewField": true
+ }
+}

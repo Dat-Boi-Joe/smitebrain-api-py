@@ -1,0 +1,91 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "smitebrain-api"
+dynamic = ["version"]
+description = "Unofficial typed Python client for the SmiteBrain API (SMITE 2 catalogue and ranked Conquest stats)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT OR Apache-2.0"
+license-files = ["LICENSE-MIT", "LICENSE-APACHE"]
+keywords = ["smite", "smite2", "smitebrain", "api", "client"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: AnyIO",
+    "Framework :: AsyncIO",
+    "Framework :: Pydantic :: 2",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
+dependencies = [
+    "anyio>=4",
+    "httpx>=0.27,<1",
+    "pydantic>=2.11,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/Dat-Boi-Joe/smitebrain-api-py"
+Changelog = "https://github.com/Dat-Boi-Joe/smitebrain-api-py/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.18",
+    "pytest>=8.4",
+    "ruff>=0.14",
+]
+
+[tool.hatch.version]
+path = "src/smitebrain_api/_version.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/scripts", "/CHANGELOG.md"]
+
+[tool.ruff]
+line-length = 96
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "COM812",  # conflicts with the formatter
+    "CPY001",  # the licence files say it
+    "D105",    # special methods need no docstring
+    "D107",
+    "D203",    # conflicts with D211
+    "D205",    # summaries may take two lines
+    "D213",    # conflicts with D212
+    "D400",
+    "D401",
+    "D415",
+    "EM",      # messages are written where they are raised
+    "FBT001",
+    "PLR0913", # endpoints have as many options as they have
+    "TC",      # pydantic reads annotations at run time
+    "TRY003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"src/smitebrain_api/_*client.py" = ["S113"] # like the Rust crate, no default timeout
+"scripts/*" = ["INP001", "S603", "T201"]
+"src/smitebrain_api/_requests.py" = ["D103"] # the clients document the endpoints
+"tests/*" = ["ANN401", "D", "FBT", "INP001", "PLC0415", "PLR2004", "S101"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "scripts"]
+mypy_path = "tests"
+enable_error_code = ["exhaustive-match", "redundant-expr", "truthy-bool"]
+
+[tool.pytest.ini_options]
+addopts = ["--strict-config", "--strict-markers"]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+filterwarnings = ["error"]
+xfail_strict = true

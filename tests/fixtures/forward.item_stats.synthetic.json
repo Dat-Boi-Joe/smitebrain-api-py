@@ -1,0 +1,50 @@
+{
+ "data": [
+  {
+   "item": "item_1000",
+   "games": 0,
+   "wins": 0,
+   "winRate": null,
+   "winRateLowerBound": null,
+   "winRateUpperBound": null,
+   "useRate": null,
+   "type": "trinket",
+   "tier": null,
+   "slot": "trinket-slot",
+   "aRowFieldFromTheFuture": {
+    "x": 1
+   }
+  },
+  {
+   "item": "item_1001",
+   "games": 12,
+   "wins": 7,
+   "winRate": 0.5833,
+   "winRateLowerBound": 0.3195,
+   "winRateUpperBound": 0.8067,
+   "useRate": 0.001,
+   "type": "god-item",
+   "tier": 0,
+   "slot": "unknown",
+   "excerpt": "Enemies hit have their healing reduced by 40%"
+  },
+  {
+   "item": "item_1002",
+   "games": 5,
+   "wins": 2,
+   "winRate": 0.4,
+   "winRateLowerBound": 0.1176,
+   "winRateUpperBound": 0.7693,
+   "useRate": 0.0004,
+   "type": "starter",
+   "tier": null,
+   "slot": "starter",
+   "upgradesTo": null,
+   "upgradedGames": 0
+  }
+ ],
+ "meta": {
+  "release": "r1-test",
+  "aMetaFieldFromTheFuture": true
+ }
+}

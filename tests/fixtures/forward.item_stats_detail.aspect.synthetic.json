@@ -1,0 +1,42 @@
+{
+ "data": {
+  "item": "aspect_1000",
+  "kind": "blessing",
+  "summary": null,
+  "aspects": [
+   {
+    "aspect": "aspect_1000",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "useRate": null,
+    "god": "god_1000",
+    "withoutAspect": {
+     "games": 0,
+     "wins": 0,
+     "winRate": null,
+     "winRateLowerBound": null,
+     "winRateUpperBound": null,
+     "aBaselineFieldFromTheFuture": 1
+    },
+    "delta": null,
+    "anAspectFieldFromTheFuture": 1
+   }
+  ],
+  "gods": [
+   {
+    "god": "god_1000",
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "useRate": null,
+    "aGodFieldFromTheFuture": 1
+   }
+  ]
+ },
+ "meta": {
+  "release": "r1-test"
+ }
+}

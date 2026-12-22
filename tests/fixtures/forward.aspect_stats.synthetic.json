@@ -1,0 +1,45 @@
+{
+ "data": [
+  {
+   "aspect": "aspect_1000",
+   "god": "god_1000",
+   "games": 0,
+   "wins": 0,
+   "winRate": null,
+   "winRateLowerBound": null,
+   "winRateUpperBound": null,
+   "useRate": null,
+   "withoutAspect": {
+    "games": 0,
+    "wins": 0,
+    "winRate": null,
+    "winRateLowerBound": null,
+    "winRateUpperBound": null,
+    "aSideFieldFromTheFuture": true
+   },
+   "delta": null,
+   "excerpt": "heals nearby allies",
+   "aRowFieldFromTheFuture": {
+    "x": 1
+   }
+  }
+ ],
+ "meta": {
+  "release": "r1797556484-e85ff0bde96f4bb4",
+  "scope": {
+   "aScopeFieldFromTheFuture": 1
+  },
+  "notes": [
+   {
+    "code": "a_code_from_the_future",
+    "message": "Hello."
+   }
+  ],
+  "aMetaFieldFromTheFuture": [
+   1,
+   2,
+   3
+  ]
+ },
+ "aNewTopLevelField": "ignored"
+}
