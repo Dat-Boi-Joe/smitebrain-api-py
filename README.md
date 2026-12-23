@@ -12,10 +12,10 @@ search, the name index, problem reports and images. It is a port of the
 
 ## Install
 
-Python 3.11 or newer. The package is not on PyPI yet, so install it from a checkout:
+Python 3.11 or newer:
 
 ```bash
-uv add ./smitebrain-api-py    # or: pip install ./smitebrain-api-py
+uv add smitebrain-api    # or: pip install smitebrain-api
 ```
 
 It depends on [`httpx`](https://www.python-httpx.org),
@@ -217,10 +217,27 @@ The tests use a mock transport and a server on this machine, never the live API.
 `src/smitebrain_api/_client.py` is generated. Change `_async_client.py`, then run
 `uv run python scripts/generate_sync.py`.
 
-Changes are listed in [CHANGELOG.md](CHANGELOG.md). The package follows
+Changes are listed in [CHANGELOG.md](https://github.com/Dat-Boi-Joe/smitebrain-api-py/blob/main/CHANGELOG.md). The package follows
 [Semantic Versioning](https://semver.org); before 1.0, a minor release may break code.
+
+## Releasing
+
+For maintainers. Pushing a tag such as `v0.1.0` runs the release workflow: it checks that the
+tag matches the package version, runs the checks, publishes to PyPI with
+[Trusted Publishing](https://docs.pypi.org/trusted-publishers/) and creates a GitHub release
+from the changelog. A published version cannot be replaced.
+
+1. Set the version in `src/smitebrain_api/_version.py`, and give it a dated section in
+   `CHANGELOG.md`.
+2. Merge that to `main`.
+3. Tag the merge commit and push the tag:
+
+   ```bash
+   git tag -a v0.1.0 -m "v0.1.0"
+   git push origin v0.1.0
+   ```
 
 ## Licence
 
-Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
-[MIT licence](LICENSE-MIT) at your option.
+Licensed under either of [Apache License, Version 2.0](https://github.com/Dat-Boi-Joe/smitebrain-api-py/blob/main/LICENSE-APACHE) or
+[MIT licence](https://github.com/Dat-Boi-Joe/smitebrain-api-py/blob/main/LICENSE-MIT) at your option.
