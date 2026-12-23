@@ -237,6 +237,11 @@ from the changelog. A published version cannot be replaced.
    git push origin v0.1.0
    ```
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](https://github.com/Dat-Boi-Joe/smitebrain-api-py/blob/main/CONTRIBUTING.md) for
+the checks, testing approach and design rules.
+
 ## Licence
 
 Licensed under either of [Apache License, Version 2.0](https://github.com/Dat-Boi-Joe/smitebrain-api-py/blob/main/LICENSE-APACHE) or
